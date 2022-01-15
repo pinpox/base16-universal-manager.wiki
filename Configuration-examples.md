@@ -1,6 +1,5 @@
 #### alacritty
-- Repo: https://github.com/aaron-williamson/base16-alacritty
-
+- Repo: https://github.com/aarowill/base16-alacritty
 
 Example configuration:
 
@@ -23,7 +22,7 @@ Replace the theme definition in the Alacritty config file by:
 ```
 
 #### amfora
-- Repo: TODO
+- Repo: https://github.com/jo1gi/base16-amfora
 
 Example configuration:
 ```yaml
@@ -33,7 +32,7 @@ Example configuration:
 ```
 
 #### binary-ninja
-- Repo: TODO
+- Repo: https://github.com/evanrichter/base16-binary-ninja
 
 Example configuration:
 ```yaml
@@ -42,7 +41,7 @@ Example configuration:
 
 ```
 #### blink
-- Repo: TODO
+- Repo: https://github.com/niklaas/base16-blink.git
 
 Example configuration:
 ```yaml
@@ -51,7 +50,7 @@ Example configuration:
 
 ```
 #### c_header
-- Repo: TODO
+- Repo: https://github.com/m1sports20/base16-c_header
 
 Example configuration:
 ```yaml
@@ -60,7 +59,7 @@ Example configuration:
 
 ```
 #### concfg
-- Repo: TODO
+- Repo: https://github.com/h404bi/base16-concfg
 
 Example configuration:
 ```yaml
@@ -69,7 +68,7 @@ Example configuration:
 
 ```
 #### conemu
-- Repo: TODO
+- Repo: https://github.com/martinlindhe/base16-conemu
 
 Example configuration:
 ```yaml
@@ -78,7 +77,7 @@ Example configuration:
 
 ```
 #### console2
-- Repo: TODO
+- Repo: https://github.com/AFulgens/base16-console2
 
 Example configuration:
 ```yaml
@@ -88,7 +87,7 @@ Example configuration:
 ```
 
 #### consolez
-- Repo: TODO
+- Repo: https://github.com/AFulgens/base16-consolez
 
 Example configuration:
 ```yaml
@@ -98,7 +97,7 @@ Example configuration:
 ```
 
 #### crosh
-- Repo: TODO
+- Repo: https://github.com/philj56/base16-crosh
 
 Example configuration:
 ```yaml
@@ -122,7 +121,7 @@ dunst:
 ```
 
 #### dwm
-- Repo: TODO
+- Repo: https://github.com/dgmulf/base16-dwm
 
 Example configuration:
 ```yaml
@@ -132,7 +131,7 @@ Example configuration:
 ```
 
 #### emacs
-- Repo: TODO
+- Repo: https://github.com/belak/base16-emacs
 
 Example configuration:
 ```yaml
@@ -142,7 +141,7 @@ Example configuration:
 ```
 
 #### everything
-- Repo: TODO
+- Repo: https://github.com/spitfire05/base16-everything
 
 Example configuration:
 ```yaml
@@ -152,7 +151,7 @@ Example configuration:
 ```
 
 #### frescobaldi
-- Repo: TODO
+- Repo: https://github.com/rkubosz/base16-frescobaldi
 
 Example configuration:
 ```yaml
@@ -190,7 +189,7 @@ fzf:
 Then add the line `source $HOME/.fzf-base16.sh` to your bash, zsh, etc.
 
 #### gnome-terminal
-- Repo: TODO
+- Repo: https://github.com/aarowill/base16-gnome-terminal
 
 Example configuration:
 ```yaml
@@ -199,7 +198,7 @@ Example configuration:
 
 ```
 #### godot
-- Repo: TODO
+- Repo: https://github.com/Calinou/base16-godot
 
 Example configuration:
 ```yaml
@@ -209,7 +208,7 @@ Example configuration:
 ```
 
 #### gtk-flatcolor
-- Repo: TODO
+- Repo: https://github.com/Misterio77/base16-gtk-flatcolor
 
 Example configuration:
 ```yaml
@@ -219,7 +218,7 @@ Example configuration:
 ```
 
 #### gtk2
-- Repo: TODO
+- Repo: https://github.com/dawikur/base16-gtk2
 
 Example configuration:
 ```yaml
@@ -229,7 +228,7 @@ Example configuration:
 ```
 
 #### hexchat
-- Repo: TODO
+- Repo: https://github.com/Diablo-D3/base16-hexchat
 
 Example configuration:
 ```yaml
@@ -239,7 +238,7 @@ Example configuration:
 ```
 
 #### highlight
-- Repo: TODO
+- Repo: https://github.com/bezhermoso/base16-highlight
 
 Example configuration:
 ```yaml
@@ -249,7 +248,7 @@ Example configuration:
 ```
 
 #### highlightjs
-- Repo: TODO
+- Repo: https://github.com/highlightjs/base16-highlightjs
 
 Example configuration:
 ```yaml
@@ -259,7 +258,7 @@ Example configuration:
 ```
 
 #### html-preview
-- Repo: TODO
+- Repo: https://github.com/chriskempson/base16-html-preview
 
 Example configuration:
 ```yaml
@@ -269,7 +268,7 @@ Example configuration:
 ```
 
 #### hugo
-- Repo: TODO
+- Repo: https://github.com/yawpitch/base16-hugo
 
 Example configuration:
 ```yaml
@@ -296,7 +295,7 @@ i3:
 i3 cannot include files, the colors have to be set in the main configuration file.
 
 #### i3status
-- Repo: TODO
+- Repo: https://github.com/Eluminae/base16-i3status
 
 Example configuration:
 ```yaml
@@ -306,7 +305,7 @@ Example configuration:
 ```
 
 #### i3status-rust
-- Repo: TODO
+- Repo: https://github.com/mystfox/base16-i3status-rust
 
 Example configuration:
 ```yaml
@@ -315,7 +314,7 @@ Example configuration:
 
 ```
 #### iterm2
-- Repo: TODO
+- Repo: https://github.com/martinlindhe/base16-iterm2
 
 Example configuration:
 ```yaml
@@ -324,7 +323,7 @@ Example configuration:
 
 ```
 #### jetbrains
-- Repo: TODO
+- Repo: https://github.com/adilosa/base16-jetbrains
 
 Example configuration:
 ```yaml
@@ -333,7 +332,7 @@ Example configuration:
 
 ```
 #### joe
-- Repo: TODO
+- Repo: https://github.com/jjjordan/base16-joe
 
 Example configuration:
 ```yaml
@@ -342,7 +341,7 @@ Example configuration:
 
 ```
 #### kakoune
-- Repo: TODO
+- Repo: https://github.com/aprilarcus/base16-kakoune
 
 Example configuration:
 ```yaml
@@ -387,7 +386,7 @@ konsole:
 Then select the theme under appearance in profile settings.
 
 #### luakit
-- Repo: TODO
+- Repo: https://github.com/twnaing/base16-luakit
 
 Example configuration:
 ```yaml
@@ -412,7 +411,7 @@ mako:
       end_marker: "# >>>>>>>>>>"
 ```
 #### mintty
-- Repo: TODO
+- Repo: https://github.com/iamthad/base16-mintty
 
 Example configuration:
 ```yaml
@@ -421,7 +420,7 @@ Example configuration:
 
 ```
 #### monodevelop
-- Repo: TODO
+- Repo: https://github.com/netpyoung/base16-monodevelop
 
 Example configuration:
 ```yaml
@@ -431,7 +430,7 @@ Example configuration:
 ```
 
 #### polybar
-- Repo: TODO
+- Repo: https://github.com/Misterio77/base16-polybar
 
 Example configuration:
 ```yaml
@@ -441,7 +440,7 @@ Example configuration:
 ```
 
 #### prism
-- Repo: TODO
+- Repo: https://github.com/atelierbram/base16-prism
 
 Example configuration:
 ```yaml
@@ -450,7 +449,7 @@ Example configuration:
 
 ```
 #### prompt-toolkit
-- Repo: TODO
+- Repo: https://github.com/memeplex/base16-prompt-toolkit
 
 Example configuration:
 ```yaml
@@ -459,7 +458,7 @@ Example configuration:
 
 ```
 #### putty
-- Repo: TODO
+- Repo: https://github.com/abravalheri/base16-putty
 
 Example configuration:
 ```yaml
@@ -468,7 +467,7 @@ Example configuration:
 
 ```
 #### pygments
-- Repo: TODO
+- Repo: https://github.com/mohd-akram/base16-pygments
 
 Example configuration:
 ```yaml
@@ -477,7 +476,7 @@ Example configuration:
 
 ```
 #### pywal
-- Repo: TODO
+- Repo: https://github.com/metalelf0/base16-pywal
 
 Example configuration:
 ```yaml
@@ -487,7 +486,7 @@ Example configuration:
 ```
 
 #### qownnotes
-- Repo: TODO
+- Repo: https://github.com/themix-project/base16-template-qOwnNotes
 
 Example configuration:
 ```yaml
@@ -497,7 +496,7 @@ Example configuration:
 ```
 
 #### qtcreator
-- Repo: TODO
+- Repo: https://github.com/ilpianista/base16-qtcreator
 
 Example configuration:
 ```yaml
@@ -575,7 +574,7 @@ if status --is-interactive; and status --is-login
 end
 ```
 #### scide
-- Repo: TODO
+- Repo: https://github.com/brunoro/base16-scide
 
 Example configuration:
 ```yaml
@@ -584,7 +583,7 @@ Example configuration:
 
 ```
 #### st
-- Repo: TODO
+- Repo: https://github.com/dgmulf/base16-st
 
 Example configuration:
 ```yaml
@@ -593,7 +592,7 @@ Example configuration:
 
 ```
 #### stumpwm
-- Repo: TODO
+- Repo: https://github.com/tpine/base16-stumpwm
 
 Example configuration:
 ```yaml
@@ -602,7 +601,7 @@ Example configuration:
 
 ```
 #### styles
-- Repo: TODO
+- Repo: https://github.com/samme/base16-styles
 
 Example configuration:
 ```yaml
@@ -657,7 +656,7 @@ colors {
 
 
 #### terminator
-- Repo: TODO
+- Repo: https://github.com/Schnouki/base16-terminator
 
 Example configuration:
 ```yaml
@@ -691,7 +690,7 @@ termite:
       end_marker: "# >>>>>>>>>>"
 ```
 #### termux
-- Repo: TODO
+- Repo: https://github.com/kdrag0n/base16-termux
 
 Example configuration:
 ```yaml
@@ -701,7 +700,7 @@ Example configuration:
 ```
 
 #### textadept
-- Repo: TODO
+- Repo: https://github.com/rgieseke/base16-textadept
 
 Example configuration:
 ```yaml
@@ -711,7 +710,7 @@ Example configuration:
 ```
 
 #### textmate
-- Repo: TODO
+- Repo: https://github.com/chriskempson/base16-textmate
 
 Example configuration:
 ```yaml
@@ -721,7 +720,7 @@ Example configuration:
 ```
 
 #### tilix
-- Repo: TODO
+- Repo: https://github.com/karlding/base16-tilix
 
 Example configuration:
 ```yaml
@@ -731,7 +730,7 @@ Example configuration:
 ```
 
 #### tmux
-- Repo: TODO
+- Repo: https://github.com/mattdavis90/base16-tmux
 
 Example configuration:
 ```yaml
@@ -739,15 +738,7 @@ Example configuration:
 //TODO
 
 ```
-#### tilix
-- Repo: TODO
 
-Example configuration:
-```yaml
-
-//TODO
-
-```
 #### vim
 - Repo: https://github.com/chriskempson/base16-vim
 
@@ -768,7 +759,7 @@ Then:
 * Create a `~/.vim/colors/base16.vim` file with the base16-universal-manager markers and the following command at the end of the file: `let g:colors_name="base16"`.
 
 #### vim-airline-themes
-- Repo: TODO
+- Repo: https://github.com/dawikur/base16-vim-airline-themes
 
 Example configuration:
 ```yaml
@@ -778,7 +769,7 @@ Example configuration:
 ```
 
 #### vimiv
-- Repo: TODO
+- Repo: https://github.com/karlch/base16-vimiv
 
 Example configuration:
 ```yaml
@@ -788,7 +779,7 @@ Example configuration:
 ```
 
 #### vis
-- Repo: TODO
+- Repo: https://github.com/pshevtsov/base16-vis
 
 Example configuration:
 ```yaml
@@ -797,7 +788,7 @@ Example configuration:
 
 ```
 #### vscode
-- Repo: TODO
+- Repo: https://github.com/golf1052/base16-vscode
 
 Example configuration:
 ```yaml
@@ -807,7 +798,7 @@ Example configuration:
 ```
 
 #### waybar
-- Repo: TODO
+- Repo: https://github.com/mnussbaum/base16-waybar
 
 Example configuration:
 ```yaml
@@ -817,7 +808,7 @@ Example configuration:
 ```
 
 #### windows-command-prompt
-- Repo: TODO
+- Repo: https://github.com/iamthad/base16-windows-command-prompt
 
 Example configuration:
 ```yaml
@@ -826,7 +817,7 @@ Example configuration:
 
 ```
 #### windows-terminal
-- Repo: TODO
+- Repo: https://github.com/wuqs-net/base16-windows-terminal
 
 Example configuration:
 ```yaml
@@ -836,7 +827,7 @@ Example configuration:
 ```
 
 #### wmaker
-- Repo: TODO
+- Repo: https://github.com/d-torrance/base16-wmaker
 
 Example configuration:
 ```yaml
@@ -846,7 +837,7 @@ Example configuration:
 ```
 
 #### wofi
-- Repo: TODO
+- Repo: https://git.sr.ht/~knezi/base16-wofi
 
 Example configuration:
 ```yaml
@@ -856,7 +847,7 @@ Example configuration:
 ```
 
 #### xcode
-- Repo: TODO
+- Repo: https://github.com/kreeger/base16-xcode
 
 Example configuration:
 ```yaml
@@ -865,7 +856,7 @@ Example configuration:
 
 ```
 #### xfce4-terminal
-- Repo: TODO
+- Repo: https://github.com/afq984/base16-xfce4-terminal
 
 Example configuration:
 ```yaml
@@ -874,7 +865,7 @@ Example configuration:
 
 ```
 #### xresources
-- Repo: https://github.com/pinpox/base16-xresources
+- Repo: https://github.com/chriskempson/base16-xresources
 
 Example configuration:
 ```yaml
@@ -888,7 +879,7 @@ xresources:
       mode: rewrite
 ```
 #### xshell
-- Repo: TODO
+- Repo: https://github.com/h404bi/base16-xshell
 
 Example configuration:
 ```yaml
