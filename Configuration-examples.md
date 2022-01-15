@@ -22,6 +22,16 @@ Replace the theme definition in the Alacritty config file by:
 # >>>>>>>>>>
 ```
 
+#### amfora
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### binary-ninja
 - Repo: TODO
 
@@ -76,6 +86,17 @@ Example configuration:
 //TODO
 
 ```
+
+#### consolez
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### crosh
 - Repo: TODO
 
@@ -99,6 +120,17 @@ dunst:
       start_marker: "# <<<<<<<<<<"
       end_marker: "# >>>>>>>>>>"
 ```
+
+#### dwm
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### emacs
 - Repo: TODO
 
@@ -108,6 +140,27 @@ Example configuration:
 //TODO
 
 ```
+
+#### everything
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
+#### frescobaldi
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### foot
 - Repo: https://codeberg.org/dnkl/foot
 
@@ -154,6 +207,17 @@ Example configuration:
 //TODO
 
 ```
+
+#### gtk-flatcolor
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### gtk2
 - Repo: TODO
 
@@ -163,6 +227,17 @@ Example configuration:
 //TODO
 
 ```
+
+#### hexchat
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### highlight
 - Repo: TODO
 
@@ -172,6 +247,17 @@ Example configuration:
 //TODO
 
 ```
+
+#### highlightjs
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### html-preview
 - Repo: TODO
 
@@ -181,6 +267,17 @@ Example configuration:
 //TODO
 
 ```
+
+#### hugo
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### i3
 - Repo: https://github.com/khamer/base16-i3
 
@@ -197,6 +294,17 @@ i3:
       end_marker: "# >>>>>>>>>>"
 ```
 i3 cannot include files, the colors have to be set in the main configuration file.
+
+#### i3status
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### i3status-rust
 - Repo: TODO
 
@@ -278,6 +386,16 @@ konsole:
 
 Then select the theme under appearance in profile settings.
 
+#### luakit
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### mako
 - Repo: https://github.com/Eluminae/base16-mako
 
@@ -311,6 +429,17 @@ Example configuration:
 //TODO
 
 ```
+
+#### polybar
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### prism
 - Repo: TODO
 
@@ -356,6 +485,17 @@ Example configuration:
 //TODO
 
 ```
+
+#### qownnotes
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### qtcreator
 - Repo: TODO
 
@@ -515,6 +655,17 @@ colors {
 }
 ```
 
+
+#### terminator
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### telegram-desktop
 - Repo: TODO
 
@@ -548,6 +699,17 @@ Example configuration:
 //TODO
 
 ```
+
+#### textadept
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### textmate
 - Repo: TODO
 
@@ -557,6 +719,17 @@ Example configuration:
 //TODO
 
 ```
+
+#### tilix
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### tmux
 - Repo: TODO
 
@@ -594,6 +767,26 @@ Then:
 * Add `colorscheme base16` to your vim config. Also add `let base16colorspace=256` before calling the colorscheme command if [you have a 256 colorspace](https://github.com/chriskempson/base16-vim#256-colorspace).
 * Create a `~/.vim/colors/base16.vim` file with the base16-universal-manager markers and the following command at the end of the file: `let g:colors_name="base16"`.
 
+#### vim-airline-themes
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
+#### vimiv
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### vis
 - Repo: TODO
 
@@ -612,6 +805,17 @@ Example configuration:
 //TODO
 
 ```
+
+#### waybar
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### windows-command-prompt
 - Repo: TODO
 
@@ -621,6 +825,36 @@ Example configuration:
 //TODO
 
 ```
+#### windows-terminal
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
+#### wmaker
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
+#### wofi
+- Repo: TODO
+
+Example configuration:
+```yaml
+
+//TODO
+
+```
+
 #### xcode
 - Repo: TODO
 
