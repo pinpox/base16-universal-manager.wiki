@@ -429,6 +429,26 @@ Example configuration:
 
 ```
 
+#### nvim
+- Repo: https://github.com/wincent/base16-nvim
+
+Example configuration:
+```yaml
+nvim:
+  enabled: true
+  files:
+    default:
+      path: ~/.config/nvim/colors/base16.lua
+      mode: replace
+      start_marker: '-- <<<<<<<<<<'
+      end_marker: '-- >>>>>>>>>>'
+```
+
+Then:
+
+- Add `colorscheme base16` to your nvim config. Also add let base16colorspace=256 before calling the colorscheme command if [you have a 256 colorspace](https://github.com/chriskempson/base16-vim#256-colorspace).
+- Create a ~/.config/nvim/colors/base16.**lua** file with the base16-universal-manager markers and the following command at the end of the file: `vim.g.colors_name = "base16"`.
+
 #### polybar
 - Repo: https://github.com/Misterio77/base16-polybar
 
@@ -750,8 +770,8 @@ vim:
     default:
       path: ~/.vim/colors/base16.vim
       mode: replace
-        start_marker: '" <<<<<<<<<<'
-        end_marker: '" >>>>>>>>>>'
+      start_marker: '" <<<<<<<<<<'
+      end_marker: '" >>>>>>>>>>'
 ```
 
 Then:
